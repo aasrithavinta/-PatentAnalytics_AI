@@ -1,0 +1,51 @@
+rank,patent_id,title,year,ipc,assignee,citations,cluster,is_antenna,status,detected_antenna,confidence_score,recency_factor,impact_score
+1,US10500113B2,massive MIMO antenna panel with beamforming calibration [Millimeter],2015,H04B 7/06,Intel,78,Millimeter Wave (mmWave),True,Granted,True,3,1.0,58.0
+2,US10500234B2,phased array antenna system for 5G NR base station [Beamformin],2016,H01Q 1/38,Ericsson,65,Beamforming & Beam Mgmt,True,Granted,True,4,0.95,54.0
+3,US10500073B2,leaky-wave antenna for mmWave scanning [Phased Arr],2016,H01Q 21/06,Apple,58,Phased Array Antenna,True,Pending,True,4,0.95,50.5
+4,US10500125B2,leaky-wave antenna for mmWave scanning [Massive MI],2017,H01Q 3/22,ZTE Corporation,57,Massive MIMO,True,Granted,True,4,0.9,49.5
+5,US10500006B2,metasurface antenna for 5G holographic beamforming [Antenna-in],2017,H01Q 9/04,Samsung Electronics,51,Antenna-in-Package (AiP),True,Pending,True,4,0.9,46.5
+6,US10500002B2,low-profile patch antenna for 5G base station [Massive MI],2015,H04B 7/08,Samsung Electronics,53,Massive MIMO,True,Abandoned,True,3,1.0,45.5
+7,US10500226B2,end-fire antenna array for 5G smartphones [Beamformin],2015,H01Q 11/12,Apple,45,Beamforming & Beam Mgmt,True,Granted,True,4,1.0,44.5
+8,US10500009B2,massive MIMO antenna panel with beamforming calibration [Beamformin],2016,H01Q 11/12,Ericsson,46,Beamforming & Beam Mgmt,True,Granted,True,4,0.95,44.5
+9,US10500294B2,wideband dipole antenna for FR1 5G handset [Massive MI],2016,H01Q 1/38,Nokia,44,Massive MIMO,True,Abandoned,True,4,0.95,43.5
+10,US10500027B2,massive MIMO antenna panel with beamforming calibration [Reconfigur],2016,H01Q 1/48,Others,44,Reconfigurable / RIS,True,Pending,True,4,0.95,43.5
+11,US10500293B2,phased array antenna system for 5G NR base station [Antenna-in],2016,H04B 7/04,Nokia,50,Antenna-in-Package (AiP),True,Granted,True,3,0.95,43.5
+12,US10500150B2,wideband dipole antenna for FR1 5G handset [Massive MI],2016,H01Q 9/04,Huawei Technologies,43,Massive MIMO,True,Pending,True,4,0.95,43.0
+13,US10500219B2,beamsteering antenna with phase-controlled elements [Antenna-in],2016,H01Q 1/48,Huawei Technologies,40,Antenna-in-Package (AiP),True,Granted,True,4,0.95,41.5
+14,US10500180B2,low-profile patch antenna for 5G base station [Beamformin],2017,H01Q 21/06,Nokia,41,Beamforming & Beam Mgmt,True,Granted,True,4,0.9,41.5
+15,US10500208B2,massive MIMO antenna panel with beamforming calibration [Antenna-in],2016,H04B 7/08,Others,46,Antenna-in-Package (AiP),True,Granted,True,3,0.95,41.5
+16,US10500003B2,reconfigurable intelligent surface antenna element [Phased Arr],2018,H01Q 21/29,MediaTek,40,Phased Array Antenna,True,Abandoned,True,4,0.85,40.5
+17,US10500200B2,phased array antenna system for 5G NR base station [Phased Arr],2017,H01Q 21/06,Intel,38,Phased Array Antenna,True,Granted,True,4,0.9,40.0
+18,US10500048B2,slot antenna with enhanced isolation for 5G MIMO [Massive MI],2017,H01Q 1/48,Ericsson,38,Massive MIMO,True,Pending,True,4,0.9,40.0
+19,US10500256B2,beamsteering antenna with phase-controlled elements [Beamformin],2018,H01Q 11/12,Intel,38,Beamforming & Beam Mgmt,True,Granted,True,4,0.85,39.5
+20,US10500393B2,channel estimation algorithm for massive MIMO systems,2017,G06F 17/10,MediaTek,54,Non-Antenna,False,Abandoned,True,1,0.9,39.0
+21,US10500056B2,end-fire antenna array for 5G smartphones [Antenna-in],2015,H01Q 11/12,LG Electronics,33,Antenna-in-Package (AiP),True,Granted,True,4,1.0,38.5
+22,US10500181B2,dual-polarized antenna array for sub-6 GHz 5G [Antenna-in],2015,H01Q 21/08,Samsung Electronics,33,Antenna-in-Package (AiP),True,Abandoned,True,4,1.0,38.5
+23,US10500304B2,conformal antenna array for vehicular 5G communication [Phased Arr],2017,H01Q 21/06,Others,34,Phased Array Antenna,True,Granted,True,4,0.9,38.0
+24,US10500032B2,phased array antenna system for 5G NR base station [Beamformin],2017,H01Q 21/00,NTT Docomo,34,Beamforming & Beam Mgmt,True,Abandoned,True,4,0.9,38.0
+25,US10500111B2,metasurface antenna for 5G holographic beamforming [Antenna-in],2017,H01Q 3/22,NTT Docomo,34,Antenna-in-Package (AiP),True,Granted,True,4,0.9,38.0
+26,US10500109B2,low-profile patch antenna for 5G base station [Massive MI],2017,H01Q 11/12,LG Electronics,34,Massive MIMO,True,Pending,True,4,0.9,38.0
+27,US10500205B2,millimeter-wave antenna-in-package for mobile terminal [Reconfigur],2015,H01Q 3/26,ZTE Corporation,32,Reconfigurable / RIS,True,Granted,True,4,1.0,38.0
+28,US10500175B2,low-profile patch antenna for 5G base station [Massive MI],2018,H01Q 21/08,LG Electronics,34,Massive MIMO,True,Granted,True,4,0.85,37.5
+29,US10500275B2,end-fire antenna array for 5G smartphones [Massive MI],2017,H04B 7/04,ZTE Corporation,39,Massive MIMO,True,Granted,True,3,0.9,37.5
+30,US10500241B2,beamsteering antenna with phase-controlled elements [Antenna-in],2017,H01Q 5/50,NTT Docomo,33,Antenna-in-Package (AiP),True,Pending,True,4,0.9,37.5
+31,US10500229B2,metasurface antenna for 5G holographic beamforming [Beamformin],2018,H01Q 21/00,NTT Docomo,33,Beamforming & Beam Mgmt,True,Abandoned,True,4,0.85,37.0
+32,US10500227B2,massive MIMO antenna panel with beamforming calibration [Reconfigur],2015,H01Q 21/08,Qualcomm,30,Reconfigurable / RIS,True,Granted,True,4,1.0,37.0
+33,US10500156B2,compact MIMO antenna for IoT 5G device [Antenna-in],2019,H01Q 3/22,Huawei Technologies,34,Antenna-in-Package (AiP),True,Granted,True,4,0.8,37.0
+34,US10500385B2,deep learning for signal detection in MIMO systems,2015,H03F 3/24,Qualcomm,47,Non-Antenna,False,Pending,True,1,1.0,36.5
+35,US10500136B2,metasurface antenna for 5G holographic beamforming [Sub-6 GHz ],2016,H01Q 3/22,Ericsson,30,Sub-6 GHz Multi-band,True,Granted,True,4,0.95,36.5
+36,US10500240B2,dielectric resonator antenna for 28 GHz 5G [Beamformin],2015,H04B 7/04,Others,34,Beamforming & Beam Mgmt,True,Granted,True,3,1.0,36.0
+37,US10500060B2,phased array antenna system for 5G NR base station [Millimeter],2017,H01Q 9/04,Samsung Electronics,29,Millimeter Wave (mmWave),True,Granted,True,4,0.9,35.5
+38,US10500022B2,phased array antenna system for 5G NR base station [Millimeter],2017,H04B 7/04,Others,35,Millimeter Wave (mmWave),True,Granted,True,3,0.9,35.5
+39,US10500255B2,conformal antenna array for vehicular 5G communication [Phased Arr],2016,H04B 7/04,ZTE Corporation,34,Phased Array Antenna,True,Abandoned,True,3,0.95,35.5
+40,US10500058B2,leaky-wave antenna for mmWave scanning [Beamformin],2018,H01Q 5/10,Apple,30,Beamforming & Beam Mgmt,True,Granted,True,4,0.85,35.5
+41,US10500301B2,dual-polarized antenna array for sub-6 GHz 5G [Beamformin],2017,H01Q 11/12,MediaTek,29,Beamforming & Beam Mgmt,True,Abandoned,True,4,0.9,35.5
+42,US10500122B2,dual-polarized antenna array for sub-6 GHz 5G [Beamformin],2019,H01Q 5/50,LG Electronics,31,Beamforming & Beam Mgmt,True,Abandoned,True,4,0.8,35.5
+43,US10500141B2,dielectric resonator antenna for 28 GHz 5G [Massive MI],2019,H01Q 9/04,Qualcomm,30,Massive MIMO,True,Granted,True,4,0.8,35.0
+44,US10500306B2,beamsteering antenna with phase-controlled elements [Phased Arr],2019,H01Q 21/06,NTT Docomo,30,Phased Array Antenna,True,Granted,True,4,0.8,35.0
+45,US10500128B2,dual-polarized antenna array for sub-6 GHz 5G [Massive MI],2018,H01Q 3/26,Samsung Electronics,28,Massive MIMO,True,Granted,True,4,0.85,34.5
+46,US10500230B2,metasurface antenna for 5G holographic beamforming [Massive MI],2017,H01Q 3/44,NTT Docomo,27,Massive MIMO,True,Granted,True,4,0.9,34.5
+47,US10500228B2,beamsteering antenna with phase-controlled elements [Millimeter],2017,H01Q 21/08,MediaTek,27,Millimeter Wave (mmWave),True,Granted,True,4,0.9,34.5
+48,US10500211B2,phased array antenna system for 5G NR base station [Phased Arr],2019,H01Q 1/24,MediaTek,29,Phased Array Antenna,True,Pending,True,4,0.8,34.5
+49,US10500138B2,dual-polarized antenna array for sub-6 GHz 5G [Beamformin],2018,H04B 7/06,Samsung Electronics,34,Beamforming & Beam Mgmt,True,Granted,True,3,0.85,34.5
+50,US10500040B2,reconfigurable intelligent surface antenna element [Massive MI],2018,H04B 7/04,Huawei Technologies,34,Massive MIMO,True,Pending,True,3,0.85,34.5
